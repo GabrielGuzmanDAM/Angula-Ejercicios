@@ -1,8 +1,8 @@
 import { Component } from '@angular/core';
 
 @Component({
-  selector: 'app-hero',
+  selector: 'app-heroe',
   standalone: false,
-  templateUrl: './heroe.component.html'
+  templateUrl: './heroe.html'
 })
 export class HeroeComponent {}

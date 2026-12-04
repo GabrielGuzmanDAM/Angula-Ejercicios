@@ -1,25 +1,19 @@
-import { Component } from '@angular/core';
+import { Component, signal} from '@angular/core';
 import { RouterOutlet, RouterLink } from '@angular/router';
 
-import { NgModule } from '@angular/core';
-
-
-import { HeroeComponent } from './Ejercicio/heroes.module';
+import { CommonModule } from '@angular/common';
+import { HeroesModule } from './Ejercicios/t44-modulo-heroe/heroes-module';
 
 @Component({
   selector: 'app-root',
-  imports: [RouterOutlet, RouterLink],
-  templateUrl: './app.html'
-})
-
-@NgModule({
-  declarations:[HeroeComponent],
-  imports:[
-    CommonModule
-  ],
-  exports:[HeroeComponent]
+  imports: [CommonModule, RouterOutlet, RouterLink, HeroesModule],
+  templateUrl: './app.html',
+  styleUrl: './app.css'
 })
 
 export class App {
+    protected readonly title = signal('Angula_Modulos');
+
+    mostrarHeroes = false;
 }
 
